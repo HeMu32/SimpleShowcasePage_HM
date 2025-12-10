@@ -21,6 +21,11 @@ body {
     border-radius: 8px;
 */
 }
+
+.card-spacer {
+    width: 100%;
+    height: 1rem;
+}
 /*
 .card-component:not(:last-child) {
     border-bottom: 1px solid #eee; 

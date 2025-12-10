@@ -92,6 +92,32 @@ function createCardElement(cardData) {
     return card;
 }
 
+function isSpacerEntry(cardData) {
+    if (!cardData || typeof cardData !== 'object') {
+        return false;
+    }
+    if (cardData.divider === true) {
+        return true;
+    }
+    if (typeof cardData.type === 'string') {
+        const normalized = cardData.type.trim().toLowerCase();
+        return normalized === 'spacer' || normalized === 'divider' || normalized === 'separator';
+    }
+    return false;
+}
+
+function createSpacerElement(cardData = {}) {
+    const spacer = document.createElement('div');
+    spacer.className = 'card-spacer';
+    const customHeight = cardData.gap ?? cardData.height ?? cardData.size;
+    if (typeof customHeight === 'number') {
+        spacer.style.height = `${customHeight}px`;
+    } else if (typeof customHeight === 'string' && customHeight.trim().length > 0) {
+        spacer.style.height = customHeight.trim();
+    }
+    return spacer;
+}
+
 document.addEventListener('DOMContentLoaded', () => {
     const mainContainer = document.body;
 
@@ -115,6 +141,10 @@ document.addEventListener('DOMContentLoaded', () => {
                 container.className = 'container';
 
                 sectionData.cards.forEach(cardData => {
+                    if (isSpacerEntry(cardData)) {
+                        container.appendChild(createSpacerElement(cardData));
+                        return;
+                    }
                     const card = createCardElement(cardData);
                     container.appendChild(card);
                 });
