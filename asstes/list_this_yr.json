@@ -152,16 +152,6 @@
       "comment": ""
     },
     {
-      "image": "asstes/",
-      "alt": "",
-      "title": "",
-      "artist": "",
-      "trkno": 0,
-      "album": "Single",
-      "year": 20,
-      "comment": ""
-    },
-    {
       "image": "asstes/maisondes_aiwanna.jpg",
       "alt": "aiwanna",
       "title": "アイワナムチュー",
@@ -170,6 +160,10 @@
       "album": "Single",
       "year": 2023,
       "comment": "还没来得及去听他们其他曲子"
+    },
+    {
+      "type": "spacer",
+      "gap": "16rem"
     }
   ]
 }
