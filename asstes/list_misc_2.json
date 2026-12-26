@@ -1,0 +1,59 @@
+{
+  "title": "乱七八糟想到了就放这里",
+  "cards": [
+    {
+      "image": "asstes/FILE_NAME.jpg",
+      "alt": "ALT_TEXT",
+      "title": "TITLE",
+      "artist": "ARTIST",
+      "trkno": 0,
+      "album": "ALBUM",
+      "year": 2000,
+      "comment": ""
+    },
+    {
+      "image": "asstes/Misc/sviridov_timefwd.jpg",
+      "alt": "timefwd",
+      "title": "Time, Forward!: VI. Time, Forward!",
+      "artist": "State TV Radio Symphony Orchestra of the USSR, Vladimir Fedoseyev",
+      "trkno": 1,
+      "album": "Sviridov: The Greatest Hits",
+      "year": 2014,
+      "comment": "有力气\n原曲发布于1965"
+    },
+    {
+      "image": "asstes/shinra-bansho_sekainoowarini.jpg",
+      "alt": "d",
+      "title": "神子さまの油揚げdisco",
+      "artist": "森羅万象",
+      "trkno": 5,
+      "album": "君と世界の終わりに",
+      "year": 2022,
+      "comment": ""
+    },
+    {
+      "image": "asstes/Misc/tayori_stargazer.jpg",
+      "alt": "tayori_stargazer",
+      "title": "Stargazer",
+      "artist": "tayori",
+      "trkno": 0,
+      "album": "Single",
+      "year": 2025,
+      "comment": ""
+    },
+    {
+      "image": "asstes/FILE_NAME.jpg",
+      "alt": "ALT_TEXT",
+      "title": "TITLE",
+      "artist": "ARTIST",
+      "trkno": 0,
+      "album": "ALBUM",
+      "year": 2000,
+      "comment": ""
+    },
+    {
+      "type": "spacer",
+      "gap": "0rem"
+    }
+  ]
+}

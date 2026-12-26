@@ -1,0 +1,59 @@
+{
+  "title": "有点怪但是又听下来了",
+  "cards": [
+    {
+      "image": "asstes/nanatsukaze_remedy.jpg",
+      "alt": "nanatsukaze_remedy",
+      "title": "四面楚歌 - Remedy",
+      "artist": "Nanatsukaze",
+      "trkno": 0,
+      "album": "Single",
+      "year": 2026,
+      "comment": ""
+    },
+    {
+      "image": "asstes/nanatsukaze_heroine.jpg",
+      "alt": "heroine",
+      "title": "ヒロイン (nakotanmaru ver.)",
+      "artist": "Nakotanmaru, PIKASONIC",
+      "trkno": 0,
+      "album": "Single",
+      "year": 2022,
+      "comment": ""
+    },
+    {
+      "image": "asstes/tayori_enrai.jpg",
+      "alt": "enrai",
+      "title": "遠雷 - Distant Thunder",
+      "artist": "tayori",
+      "trkno": 0,
+      "album": "Single",
+      "year": 2025,
+      "comment": "在等重制版了.cdr"
+    },
+    {
+      "image": "asstes/asu_observemedley.webp",
+      "alt": "observemedley",
+      "title": "メドレーの観察 - Observe Medley",
+      "artist": "明透 -ASU-",
+      "trkno": 0,
+      "album": "Single",
+      "year": 2026,
+      "comment": "小葱😋明透😋牛肉😡"
+    },
+    {
+      "image": "asstes/orihime_sksj.webp",
+      "alt": "sakurashinjuu",
+      "title": "桜心中",
+      "artist": "御莉姫",
+      "trkno": 0,
+      "album": "Single",
+      "year": 2026,
+      "comment": ""
+    },
+    {
+      "type": "spacer",
+      "gap": "0rem"
+    }
+  ]
+}
